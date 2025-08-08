@@ -1,0 +1,312 @@
+[
+    {
+        "id" : 1,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://*.doubleclick.net/*"
+        }
+    },
+    {
+        "id" : 2,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://googleadservices.com/*"
+        }
+    },
+    {
+        "id" : 3,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://ads.microsoft.com/*"
+        }
+    },
+    {
+        "id" : 4,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://adnxs.comm/*"
+        }
+    },
+    {
+        "id" : 5,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://xandr.com/*"
+        }
+    },
+    {
+        "id" : 6,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://aax.amazon-adsystem.com/*"
+        }
+    },
+    {
+        "id" : 7,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://amazon-adsystem.com/*"
+        }
+    },
+    {
+        "id" : 8,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://amazon-adsystem.com/*"
+        }
+    },
+    {
+        "id" : 9,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://ads.yahoo.com/*"
+        }
+    },
+    {
+        "id" : 10,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://advertising.com/*"
+        }
+    },
+    {
+        "id" : 11,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://rubiconproject.com/*"
+        }
+    },
+    {
+        "id" : 12,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://magnite.com/*"
+        }
+    },
+    {
+        "id" : 13,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://emsrvr.com/*"
+        }
+    },
+    {
+        "id" : 14,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://openx.net/*"
+        }
+    },
+    {
+        "id" : 15,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://openx.com/*"
+        }
+    },
+    {
+        "id" : 16,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://pubmatic.com/*"
+        }
+    },
+    {
+        "id" : 17,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://ads.pubmatic.com/*"
+        }
+    },
+    {
+        "id" : 18,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://pubm.net/*"
+        }
+    },
+    {
+        "id" : 19,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://indexexchange.com/*"
+        }
+    },
+    {
+        "id" : 20,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://casalemedia.com/*"
+        }
+    },
+    {
+        "id" : 21,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://adsrvr.org/*"
+        }
+    },
+    {
+        "id" : 22,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://ttd.com/*"
+        }
+    },
+    {
+        "id" : 23,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://www.google.com/search?q=mathtag.com/*"
+        }
+    },
+    {
+        "id" : 24,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://criteo.com/*"
+        }
+    },
+    {
+        "id" : 25,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://criteo.net/*"
+        }
+    },
+    {
+        "id" : 26,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://taboola.com/*"
+        }
+    },
+    {
+        "id" : 27,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://trc.taboola.com/*"
+        }
+    },
+    {
+        "id" : 28,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://outbrain.com/*"
+        }
+    },
+    {
+        "id" : 29,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://outbrain.ord/*"
+        }
+    },
+    {
+        "id" : 30,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://adroll.com/*"
+        }
+    },
+    {
+        "id" : 31,
+        "priority" : 1,
+        "action" : {
+            "type" : "block"
+        },
+        "condition" : {
+            "urlFilter" : "*://www.google.com/search?q=d.adroll.com/*"
+        }
+    }
+]
