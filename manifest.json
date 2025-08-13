@@ -1,0 +1,19 @@
+{
+    "name" : "AdBlock",
+    "version" : "1.0.0",
+    "manifest_version" : 3,
+    "description" : "A simple adBlocker that blocks most usual domains that serve ads.",
+    "permissions" : [
+        "declarativeNetRequest"
+    ],
+    "declarative_net_request" : {
+        "rule_resources" : [
+            {
+                "id" : "ruleset_1",
+                "enabled" : true,
+                "path" : "rules.json"
+            }
+        ]
+    }
+
+}
